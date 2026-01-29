@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhinav Bellamkonda | Portfolio</title>
+
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="logo" href="#top" aria-label="Abhinav Bellamkonda">Abhinav Bellamkonda</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="button small">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">Full Stack Developer</p>
+        <h1>Building reliable, cloud-native systems at scale.</h1>
+        <p class="lead">
+          I’m Abhinav Bellamkonda, a software engineer with 5+ years of experience designing
+          distributed, backend-heavy platforms using Java, Spring Boot, AWS, and GCP.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">Explore Projects</a>
+          <a class="button ghost" href="https://www.linkedin.com/in/abhinav-i-bella/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="button ghost" href="https://github.com/Abhi-AIX" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="about" class="section container">
+      <div class="section-heading">
+        <h2>About</h2>
+        <p>Full Stack Developer specializing in distributed systems, cloud platforms, and performance engineering.</p>
+      </div>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Summary</h3>
+          <p>
+            I build scalable services that are secure, fast, and observable. I focus on event-driven architectures,
+            microservices, and cloud-native platforms, integrating AI-assisted tools to accelerate delivery.
+          </p>
+        </div>
+        <div class="card">
+          <h3>What I focus on</h3>
+          <ul class="checklist">
+            <li>High-throughput APIs and caching strategy</li>
+            <li>Reliable CI/CD and container orchestration</li>
+            <li>Security-first authentication and data integrity</li>
+            <li>Observability, monitoring, and incident response</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Tooling</h3>
+          <p>
+            Java (8–17), Spring Boot, Kafka, AWS, GCP, Kubernetes, Terraform,
+            GitHub Actions, Jenkins, and AI productivity tools like GitHub Copilot and Cursor.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section container">
+      <div class="section-heading">
+        <h2>Experience</h2>
+        <p>Recent roles focused on distributed systems, cloud scalability, and performance optimization.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-left">
+            <span class="timeline-date">Aug 2022 — Present</span>
+            <h3>Software Engineer</h3>
+            <p class="timeline-company">BOK Financial</p>
+          </div>
+          <div class="timeline-body">
+            <ul>
+              <li>Architected an event-driven messaging backbone for 12+ microservices processing 100K+ daily transactions, boosting scalability by 45% with 99.9% availability.</li>
+              <li>Improved API throughput by 30% with Redis caching and removal of redundant database bottlenecks.</li>
+              <li>Revamped authentication and optimized 300+ SQL queries, cutting security vulnerabilities by 95%.</li>
+              <li>Engineered Kubernetes-based CI/CD pipelines, reducing release time by 40%.</li>
+            </ul>
+            <div class="pill-row">
+              <span>Kafka</span><span>Spring Boot</span><span>AWS</span><span>Kubernetes</span><span>Redis</span><span>PostgreSQL</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-left">
+            <span class="timeline-date">Jan 2020 — Jul 2021</span>
+            <h3>Java Developer</h3>
+            <p class="timeline-company">Broadridge</p>
+          </div>
+          <div class="timeline-body">
+            <ul>
+              <li>Automated data-driven dashboards, reducing reporting effort by 60% and improving business visibility.</li>
+              <li>Refactored aggregations and indexes, increasing dashboard data retrieval speed by 40%.</li>
+            </ul>
+            <div class="pill-row">
+              <span>React</span><span>TypeScript</span><span>Node.js</span><span>MongoDB</span><span>AWS</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-heading">
+        <h2>Projects</h2>
+        <p>Selected work showcasing product delivery, indexing optimization, and cloud services.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-content">
+            <h3>Anti Desk Handbook</h3>
+            <p>
+              A modern handbook experience built to share knowledge and workflows with a clean, fast UI.
+            </p>
+            <ul>
+              <li>Responsive layout optimized for reading</li>
+              <li>Focused navigation and clear content hierarchy</li>
+            </ul>
+            <div class="pill-row">
+              <span>Web</span><span>UI/UX</span><span>Content</span>
+            </div>
+            <div class="project-links">
+              <a href="https://anti-desk-handbook.vercel.app/" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <h3>Research Content Management</h3>
+            <p>
+              Cloud-based platform to manage research content with metadata-driven indexing.
+              Reduced document search time by 60% via structured indexing (title, area, topic).
+            </p>
+            <ul>
+              <li>Authentication, storage, and access controls</li>
+              <li>Search relevance tuned for large content sets</li>
+            </ul>
+            <div class="pill-row">
+              <span>React</span><span>Firebase</span><span>GCP</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Abhinavbellamkonda/Research-Content-Management" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <div class="section-heading">
+        <h2>Skills</h2>
+        <p>Core technologies across backend engineering, cloud infrastructure, and quality tooling.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Languages</h3>
+          <div class="pill-row">
+            <span>Java (8, 11, 17)</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>HTML5</span><span>CSS3</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Frameworks & APIs</h3>
+          <div class="pill-row">
+            <span>Spring</span><span>Spring Boot</span><span>Spring Batch</span><span>Spring Cloud Stream</span><span>Node.js</span><span>REST</span><span>SOAP</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Cloud & DevOps</h3>
+          <div class="pill-row">
+            <span>AWS</span><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>Jenkins</span><span>GitHub Actions</span><span>CI/CD</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Data & Messaging</h3>
+          <div class="pill-row">
+            <span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>Kafka</span><span>JMS</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Testing & Quality</h3>
+          <div class="pill-row">
+            <span>JUnit</span><span>Mockito</span><span>Cypress</span><span>SonarQube</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Security & Monitoring</h3>
+          <div class="pill-row">
+            <span>JWT</span><span>OAuth2</span><span>OWASP</span><span>NGINX</span><span>Prometheus</span><span>Grafana</span><span>Jira</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>AI & Productivity</h3>
+          <div class="pill-row">
+            <span>GitHub Copilot</span><span>Cursor</span><span>Code Reviews</span><span>Refactoring</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section container">
+      <div class="section-heading">
+        <h2>Education & Certifications</h2>
+        <p>Academic foundation and cloud certifications.</p>
+      </div>
+      <div class="two-column">
+        <div class="card">
+          <h3>Education</h3>
+          <p><strong>M.S. Applied Computer Science</strong></p>
+          <p>Northwest Missouri State University • GPA 3.6/4.0</p>
+        </div>
+        <div class="card">
+          <h3>Certifications</h3>
+          <ul>
+            <li>Azure AI Fundamentals (AI-900, 2025)</li>
+            <li>Azure Fundamentals (AZ-900, 2022)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact-card">
+        <div>
+          <h2>Let’s build something reliable together.</h2>
+          <p>Open to roles in software engineering, backend systems, and distributed architectures.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button" href="mailto:abhinavbella04@example.com">Email Me</a>
+          <a class="button ghost" href="https://www.linkedin.com/in/abhinav-i-bella/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="button ghost" href="https://github.com/Abhi-AIX" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Abhinav Bellamkonda. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="mailto:abhinavbella04@example.com">Email</a>
+        <a href="https://www.linkedin.com/in/abhinav-i-bella/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Abhi-AIX" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle?.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      links?.classList.toggle('open');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
